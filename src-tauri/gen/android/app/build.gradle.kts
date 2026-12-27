@@ -37,6 +37,12 @@ android {
             }
         }
         getByName("release") {
+            // Assinado com a debug keystore padrão (androiddebugkey, auto-gerada
+            // pelo próprio SDK em qualquer máquina/CI) só para permitir instalar
+            // o release stripado para testes, já que não há keystore de
+            // publicação configurada neste projeto. Antes de publicar na loja,
+            // trocar por uma signingConfig de release própria.
+            signingConfig = signingConfigs.getByName("debug")
             isMinifyEnabled = true
             proguardFiles(
                 *fileTree(".") { include("**/*.pro") }
