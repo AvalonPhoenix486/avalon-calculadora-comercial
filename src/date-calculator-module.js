@@ -35,9 +35,11 @@
     datesToggle.setAttribute('aria-expanded', 'true');
     if (!weekdayListEl.children.length) renderWeekdayCheckboxes();
     if (!fromInput.value) fromInput.value = CalendarEngine.formatDateStr(CalendarEngine.getCurrentDate());
+    AndroidBackStack.push('dates', closeDatesModule);
   }
 
   function closeDatesModule() {
+    AndroidBackStack.remove('dates');
     datesModule.classList.remove('open');
     datesModule.setAttribute('aria-hidden', 'true');
     datesBackdrop.classList.remove('open');

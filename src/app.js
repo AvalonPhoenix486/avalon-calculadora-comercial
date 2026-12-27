@@ -242,9 +242,11 @@
     historyBackdrop.hidden = false;
     requestAnimationFrame(() => historyBackdrop.classList.add('open'));
     historyToggle.setAttribute('aria-expanded', 'true');
+    AndroidBackStack.push('history', closeHistory);
   }
 
   function closeHistory() {
+    AndroidBackStack.remove('history');
     historyPanel.classList.remove('open');
     historyPanel.setAttribute('aria-hidden', 'true');
     historyBackdrop.classList.remove('open');
@@ -339,8 +341,10 @@
     mainMenuBackdrop.hidden = false;
     requestAnimationFrame(() => mainMenuBackdrop.classList.add('open'));
     menuToggle.setAttribute('aria-expanded', 'true');
+    AndroidBackStack.push('menu', closeMenu);
   }
   function closeMenu() {
+    AndroidBackStack.remove('menu');
     mainMenu.classList.remove('open');
     mainMenu.setAttribute('aria-hidden', 'true');
     mainMenuBackdrop.classList.remove('open');

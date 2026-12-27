@@ -116,9 +116,11 @@
     cashToggle.setAttribute('aria-expanded', 'true');
     if (!cashDateInput.value) cashDateInput.value = CalendarEngine.formatDateStr(CalendarEngine.getCurrentDate());
     loadForDate(cashDateInput.value);
+    AndroidBackStack.push('cash', closeCashModule);
   }
 
   function closeCashModule() {
+    AndroidBackStack.remove('cash');
     cashModule.classList.remove('open');
     cashModule.setAttribute('aria-hidden', 'true');
     cashBackdrop.classList.remove('open');

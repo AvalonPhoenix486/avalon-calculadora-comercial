@@ -23,9 +23,11 @@
     requestAnimationFrame(() => settingsBackdrop.classList.add('open'));
     settingsToggle.setAttribute('aria-expanded', 'true');
     renderWeekdays();
+    AndroidBackStack.push('settings', closeSettingsModule);
   }
 
   function closeSettingsModule() {
+    AndroidBackStack.remove('settings');
     settingsModule.classList.remove('open');
     settingsModule.setAttribute('aria-hidden', 'true');
     settingsBackdrop.classList.remove('open');

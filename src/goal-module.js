@@ -187,9 +187,11 @@
     goalToggle.setAttribute('aria-expanded', 'true');
     if (!saleDateInput.value) saleDateInput.value = CalendarEngine.formatDateStr(CalendarEngine.getCurrentDate());
     renderAll();
+    AndroidBackStack.push('goal', closeGoalModule);
   }
 
   function closeGoalModule() {
+    AndroidBackStack.remove('goal');
     goalModule.classList.remove('open');
     goalModule.setAttribute('aria-hidden', 'true');
     goalBackdrop.classList.remove('open');
