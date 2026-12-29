@@ -1,0 +1,67 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="32%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#1f7a57"/>
+      <stop offset="55%" stop-color="#0e4430"/>
+      <stop offset="100%" stop-color="#062318"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf0c0"/>
+      <stop offset="45%" stop-color="#d9b24a"/>
+      <stop offset="100%" stop-color="#8a6a1d"/>
+    </linearGradient>
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#11462f"/>
+      <stop offset="100%" stop-color="#062117"/>
+    </linearGradient>
+    <linearGradient id="displayGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#083024"/>
+      <stop offset="100%" stop-color="#01100b"/>
+    </linearGradient>
+    <linearGradient id="keyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f3a28"/>
+      <stop offset="100%" stop-color="#082218"/>
+    </linearGradient>
+    <linearGradient id="crystalGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a8f6d4"/>
+      <stop offset="45%" stop-color="#2fb27d"/>
+      <stop offset="100%" stop-color="#0c5c3e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- icon canvas -->
+  <rect x="0" y="0" width="1024" height="1024" rx="192" fill="url(#bgGrad)"/>
+
+  <!-- calculator body: gold case + dark green face -->
+  <rect x="152" y="132" width="720" height="760" rx="76" fill="url(#bodyGrad)" stroke="url(#goldGrad)" stroke-width="30"/>
+
+  <!-- display -->
+  <rect x="222" y="212" width="580" height="188" rx="34" fill="url(#displayGrad)" stroke="url(#goldGrad)" stroke-width="12"/>
+
+  <!-- crystal, secondary element inside display, top-right -->
+  <g transform="translate(726,290) rotate(10)">
+    <polygon points="0,-58 40,-18 24,52 -24,52 -40,-18" fill="url(#crystalGrad)" stroke="#e7fff2" stroke-width="4" stroke-opacity="0.6"/>
+    <polygon points="0,-58 0,52 -24,52 -40,-18" fill="#0c5c3e" fill-opacity="0.35"/>
+    <polyline points="-40,-18 40,-18 0,52 -40,-18" fill="none" stroke="#e7fff2" stroke-width="3" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- keypad: 2x2, + - x = -->
+  <!-- key 1 (+) -->
+  <rect x="222" y="452" width="262" height="172" rx="34" fill="url(#keyGrad)" stroke="url(#goldGrad)" stroke-width="14"/>
+  <rect x="283" y="521" width="140" height="34" rx="17" fill="url(#goldGrad)"/>
+  <rect x="336" y="468" width="34" height="140" rx="17" fill="url(#goldGrad)"/>
+
+  <!-- key 2 (minus) -->
+  <rect x="540" y="452" width="262" height="172" rx="34" fill="url(#keyGrad)" stroke="url(#goldGrad)" stroke-width="14"/>
+  <rect x="601" y="521" width="140" height="34" rx="17" fill="url(#goldGrad)"/>
+
+  <!-- key 3 (times) -->
+  <rect x="222" y="660" width="262" height="172" rx="34" fill="url(#keyGrad)" stroke="url(#goldGrad)" stroke-width="14"/>
+  <rect x="283" y="729" width="140" height="34" rx="17" fill="url(#goldGrad)" transform="rotate(45 353 746)"/>
+  <rect x="283" y="729" width="140" height="34" rx="17" fill="url(#goldGrad)" transform="rotate(-45 353 746)"/>
+
+  <!-- key 4 (equals) -->
+  <rect x="540" y="660" width="262" height="172" rx="34" fill="url(#keyGrad)" stroke="url(#goldGrad)" stroke-width="14"/>
+  <rect x="601" y="709" width="140" height="34" rx="17" fill="url(#goldGrad)"/>
+  <rect x="601" y="769" width="140" height="34" rx="17" fill="url(#goldGrad)"/>
+</svg>
